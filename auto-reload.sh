@@ -1,0 +1,1 @@
+while inotifywait -e close_write ~/.config/waybar; do kiall -SIGUSR2 waybar; done

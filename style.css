@@ -1,0 +1,70 @@
+* {
+    /* `otf-font-awesome` is required to be installed for icons */
+    font-family: "JetBrainsMono Nerd Font Propo", sans-serif;
+    font-size: 15px;
+}
+
+window#waybar {
+    background-color: rgba(24, 24, 27, 0.2);
+    color: #ffffff;
+}
+
+#workspaces button {
+    padding: 3px;
+    margin: 7px 0px 7px 7px;
+    background: transparent;
+    border-radius: 2px;
+    color: #fff;
+}
+
+#workspaces button.active {
+    background: rgba(117, 241, 250, 1);
+    color: black;
+    font-weight: 700;
+
+}
+
+#workspaces button.urgent {
+    background: rgba(227, 81, 75, 1);
+    color: #fff;
+}
+
+#battery,
+#bluetooth,
+#network,
+#cpu,
+#memory,
+#volume {
+    border-radius: 8px;
+    padding: 5px 8px;
+    background: rgba(52, 54, 54, 0.913);
+    margin: 5px 10px 5px 0px;
+}
+
+#pulseaudio-slider {
+    padding: 0px;
+    margin: 0px;
+    margin-left: 8px;
+}
+
+#pulseaudio-slider slider {
+    all: unset;
+    min-height: 0;
+    min-width: 0;
+    opacity: 0;
+    background-image: none;
+    box-shadow: none;
+}
+
+#pulseaudio-slider trough {
+    min-height: 8px;
+    min-width: 75px;
+    border-radius: 5px;
+    background: rgba(44, 51, 51, 0.913);
+}
+
+#pulseaudio-slider highlight {
+    min-width: 10px;
+    border-radius: 5px;
+    background: rgb(61, 71, 72);
+}
